@@ -3,10 +3,11 @@
 import { useState } from 'react';
 import { useTranslations } from 'next-intl';
 
-// «(Speed Up) تحت قمر دبي» — the single-track album playlist on YouTube Music
+// «(Speed Up) تحت قمر دبي» — the only track of the YouTube Music album
+// OLAK5uy_m7isR2ffmi4hQ8I2aL1rNMTbv4nklD8mI. The album playlist itself
+// can't be passed as ?list= — the embedded player answers "Video unavailable".
 const VIDEO_ID = 'BxeRLl2I63k';
-const PLAYLIST_ID = 'OLAK5uy_m7isR2ffmi4hQ8I2aL1rNMTbv4nklD8mI';
-const EMBED_URL = `https://www.youtube.com/embed/${VIDEO_ID}?list=${PLAYLIST_ID}&autoplay=1&playsinline=1`;
+const EMBED_URL = `https://www.youtube.com/embed/${VIDEO_ID}?autoplay=1&playsinline=1`;
 
 /**
  * Lite YouTube-плеер в hero. Пока юзер не кликнул — только золотая
