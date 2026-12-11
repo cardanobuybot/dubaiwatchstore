@@ -95,7 +95,7 @@ Brass, copper and coloured-glass *fanoos* (lanterns) turn up in every souk in Du
 
 ## 13. A watch with a Dubai story — The Palm Collection
 
-*Full disclosure: I make these.* If you want a Dubai souvenir you can wear that isn't mass-produced, this is my project: **The Palm Collection** — three one-of-one automatic watches, one Black (DLC), one Steel and one Gold (PVD), with a hand-designed Palm silhouette on the dial. None will be made again. Inside is a **Japanese TMI automatic movement** (NH70A, NH71A or NH72A, depending on the finish) with hand-winding, hacking seconds and about 41 hours of power reserve. **5,500 AED**, free worldwide tracked shipping. Direct sale only, no reseller. It's a good fit for someone who wants a gift that says "Dubai" without a tourist logo, and who likes the idea of owning something exactly once. See the [design story](/en/blog/palm-jumeirah-trio) or [browse the collection](/en#collection).
+*Full disclosure: I make these.* If you want a Dubai souvenir you can wear that isn't mass-produced, this is my project: **The Palm Collection** — three one-of-one automatic watches, one Black (DLC), one Steel and one Gold (PVD), with a hand-designed Palm silhouette on the dial. None will be made again. Inside is a **Japanese TMI automatic movement** (NH70A, NH71A or NH72A, depending on the finish) with hand-winding, hacking seconds and about 41 hours of power reserve. **$1,390** (about 5,105 AED), free worldwide tracked shipping. Direct sale only, no reseller. It's a good fit for someone who wants a gift that says "Dubai" without a tourist logo, and who likes the idea of owning something exactly once. See the [design story](/en/blog/palm-jumeirah-trio) or [browse the collection](/en#collection).
 
 [[watch-cta:steel]]
 

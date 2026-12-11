@@ -46,7 +46,7 @@ export async function generateMetadata({
       locale: isAr ? 'ar_AE' : 'en_AE',
       images: [
         {
-          url: '/og.png',
+          url: '/og.png?v=2',
           width: 1200,
           height: 630,
           alt: 'The Palm Collection — three one-of-one automatic watches with a Palm dial',
@@ -58,7 +58,7 @@ export async function generateMetadata({
       title: 'The Palm Collection',
       description:
         'Three one-of-one automatic watches with a hand-designed Palm dial.',
-      images: ['/og.png'],
+      images: ['/og.png?v=2'],
     },
     verification: {
       google: 'VLFCe_9aYn3PBBDTp8otVOhLO8St893nyIV6yOfaNts',

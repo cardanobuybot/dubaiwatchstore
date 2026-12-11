@@ -1,7 +1,6 @@
 export type Watch = {
   id: 'w1' | 'w2' | 'w3';
   image: string;
-  priceAED?: number;
   /** PayPal invoice for this piece — the only way to buy it on the site. */
   paypal: string;
 };

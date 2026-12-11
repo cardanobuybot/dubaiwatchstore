@@ -48,7 +48,7 @@ export async function WatchCTA({
           {brand} · {model}
         </h3>
         <p className="mt-2 text-sm text-white/60">
-          {tc('price')} <span className="text-white/40">· {tc('priceUsd')}</span>
+          {tc('price')} <span className="text-white/40">· {tc('priceAed')}</span>
         </p>
       </div>
       {watch ? (

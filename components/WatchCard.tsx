@@ -43,7 +43,7 @@ export function WatchCard({ watch }: { watch: Watch }) {
               {t('collection.price')}
             </span>
             <span className="text-xs text-white/50">
-              {t('collection.priceUsd')}
+              {t('collection.priceAed')}
             </span>
           </div>
           <p className="mt-1 text-[11px] uppercase tracking-[0.2em] text-gold/80">

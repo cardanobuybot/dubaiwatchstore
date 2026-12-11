@@ -3,7 +3,7 @@ import { watches } from '@/data/watches';
 import { CONTACT } from '@/lib/contact';
 
 const SITE_URL = 'https://dubaiwatchstore.ae';
-const PRICE_AED = 5500;
+const PRICE_USD = 1390;
 
 /**
  * Structured data (schema.org) — Organization + one Product per watch.
@@ -30,8 +30,8 @@ export async function HomeJsonLd({ locale }: { locale: string }) {
     itemCondition: 'https://schema.org/NewCondition',
     offers: {
       '@type': 'Offer',
-      priceCurrency: 'AED',
-      price: PRICE_AED,
+      priceCurrency: 'USD',
+      price: PRICE_USD,
       availability: 'https://schema.org/InStock',
       itemCondition: 'https://schema.org/NewCondition',
       areaServed: { '@type': 'Place', name: 'Worldwide' },
@@ -40,7 +40,7 @@ export async function HomeJsonLd({ locale }: { locale: string }) {
         shippingRate: {
           '@type': 'MonetaryAmount',
           value: 0,
-          currency: 'AED',
+          currency: 'USD',
         },
         shippingDestination: {
           '@type': 'DefinedRegion',

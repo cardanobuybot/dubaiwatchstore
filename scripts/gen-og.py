@@ -36,7 +36,7 @@ d.text((72, 356), "The Palm, drawn into the dial.", font=ImageFont.truetype(SERI
 d.text((72, 400), "One of each finish. When they're gone, they're gone.",
        font=ImageFont.truetype(SERIF_R, 24), fill=MUTED)
 
-d.text((72, 470), "5,500 AED · Free worldwide tracked shipping",
+d.text((72, 470), "$1,390 · Free worldwide tracked shipping",
        font=ImageFont.truetype(SERIF_R, 30), fill=MUTED)
 
 d.line([(72, 538), (172, 538)], fill=GOLD, width=2)
