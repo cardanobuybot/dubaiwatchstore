@@ -3,8 +3,10 @@
 import { useState } from 'react';
 import { useTranslations } from 'next-intl';
 
-const VIDEO_ID = 'd5Jr9U-BSDw';
-const EMBED_URL = `https://www.youtube.com/embed/${VIDEO_ID}?autoplay=1&playsinline=1`;
+// «(Speed Up) تحت قمر دبي» — the single-track album playlist on YouTube Music
+const VIDEO_ID = 'BxeRLl2I63k';
+const PLAYLIST_ID = 'OLAK5uy_m7isR2ffmi4hQ8I2aL1rNMTbv4nklD8mI';
+const EMBED_URL = `https://www.youtube.com/embed/${VIDEO_ID}?list=${PLAYLIST_ID}&autoplay=1&playsinline=1`;
 
 /**
  * Lite YouTube-плеер в hero. Пока юзер не кликнул — только золотая
@@ -12,7 +14,7 @@ const EMBED_URL = `https://www.youtube.com/embed/${VIDEO_ID}?autoplay=1&playsinl
  * засчитывается YouTube-счётчиком. Iframe не грузится до клика, поэтому
  * не влияет на LCP/первый paint.
  *
- * Трек: «تحت قمر دبي (Slowed)» — «Under Dubai Moon». Арабское название
+ * Трек: «(Speed Up) تحت قمر دبي» — «Under Dubai Moon». Арабское название
  * показываем на обеих локалях (en/ar) — у трека нет английского варианта.
  */
 export function HeroPlayer() {
@@ -25,7 +27,7 @@ export function HeroPlayer() {
         <div className="mb-2 flex items-center gap-2 px-1 text-xs">
           <span className="text-gold">♪</span>
           <span className="font-arabic text-white/85">تحت قمر دبي</span>
-          <span className="text-white/40">(Slowed)</span>
+          <span className="text-white/40">(Speed Up)</span>
           <span className="ml-auto text-[10px] uppercase tracking-wider text-white/40">
             {t('onYouTube')}
           </span>
@@ -33,7 +35,7 @@ export function HeroPlayer() {
         {played ? (
           <iframe
             src={EMBED_URL}
-            title="تحت قمر دبي (Slowed) — YouTube"
+            title="تحت قمر دبي (Speed Up) — YouTube"
             allow="autoplay; encrypted-media; picture-in-picture; clipboard-write"
             allowFullScreen
             referrerPolicy="strict-origin-when-cross-origin"
