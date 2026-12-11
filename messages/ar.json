@@ -45,8 +45,7 @@
     "priceUsd": "≈ 1,499 دولار",
     "shipping": "شحن مجاني حول العالم",
     "limitedBadge": "1 of 1",
-    "inquire": "Reserve on WhatsApp",
-    "payRevolut": "Pay via Revolut",
+    "buy": "اشترِ عبر PayPal",
     "specsLabel": "المواصفات"
   },
   "dial": {
@@ -73,9 +72,8 @@
   },
   "contact": {
     "title": "Claim yours before someone else does.",
-    "subtitle": "Message me directly. I usually reply within the hour.",
-    "whatsapp": "Message on WhatsApp",
-    "orPay": "Or pay directly via Revolut"
+    "subtitle": "اختر ساعتك وادفع بأمان عبر PayPal.",
+    "buy": "اشترِ {model}"
   },
   "motion": {
     "eyebrow": "On the Wrist",

@@ -1,5 +1,5 @@
 import { getTranslations } from 'next-intl/server';
-import { Link } from '@/i18n/routing';
+import { watches } from '@/data/watches';
 
 type Variant = 'black' | 'steel' | 'gold';
 
@@ -23,6 +23,7 @@ export async function WatchCTA({
   variant?: Variant;
 }) {
   const id = VARIANT_TO_ID[variant];
+  const watch = watches.find((w) => w.id === id);
   const [tw, tc] = await Promise.all([
     getTranslations({ locale, namespace: `watches.${id}` }),
     getTranslations({ locale, namespace: 'collection' }),
@@ -50,12 +51,16 @@ export async function WatchCTA({
           {tc('price')} <span className="text-white/40">· {tc('priceUsd')}</span>
         </p>
       </div>
-      <Link
-        href="/#collection"
-        className="btn-gold shrink-0 whitespace-nowrap self-start md:self-center"
-      >
-        {tc('inquire')}
-      </Link>
+      {watch ? (
+        <a
+          href={watch.paypal}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="btn-gold shrink-0 whitespace-nowrap self-start md:self-center"
+        >
+          {tc('buy')}
+        </a>
+      ) : null}
     </aside>
   );
 }

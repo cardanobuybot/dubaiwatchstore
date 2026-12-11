@@ -1,6 +1,5 @@
 import { useTranslations } from 'next-intl';
 import type { Watch } from '@/data/watches';
-import { CONTACT, whatsappLink } from '@/lib/contact';
 
 export function WatchCard({ watch }: { watch: Watch }) {
   const t = useTranslations();
@@ -10,8 +9,6 @@ export function WatchCard({ watch }: { watch: Watch }) {
   const description = t(`watches.${watch.id}.description`);
   const specs = t(`watches.${watch.id}.specs`);
   const badge = t('collection.limitedBadge');
-
-  const msg = `Hi, I'm interested in ${brand} · ${model} (${badge}).`;
 
   return (
     <article className="group flex flex-col border border-white/5 bg-ink-soft transition hover:border-gold/40">
@@ -53,20 +50,12 @@ export function WatchCard({ watch }: { watch: Watch }) {
             {t('collection.shipping')}
           </p>
           <a
-            href={whatsappLink(msg)}
+            href={watch.paypal}
             target="_blank"
             rel="noopener noreferrer"
             className="btn-gold mt-5 w-full"
           >
-            {t('collection.inquire')}
-          </a>
-          <a
-            href={CONTACT.revolut}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-2 block text-center text-[11px] uppercase tracking-[0.25em] text-white/50 hover:text-gold"
-          >
-            {t('collection.payRevolut')} →
+            {t('collection.buy')}
           </a>
         </div>
       </div>

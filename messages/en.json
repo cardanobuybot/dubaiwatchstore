@@ -45,8 +45,7 @@
     "priceUsd": "≈ $1,499",
     "shipping": "Free worldwide shipping",
     "limitedBadge": "1 of 1",
-    "inquire": "Reserve on WhatsApp",
-    "payRevolut": "Pay via Revolut",
+    "buy": "Buy with PayPal",
     "specsLabel": "Specs"
   },
   "dial": {
@@ -73,9 +72,8 @@
   },
   "contact": {
     "title": "Claim yours before someone else does.",
-    "subtitle": "Message me directly. I usually reply within the hour.",
-    "whatsapp": "Message on WhatsApp",
-    "orPay": "Or pay directly via Revolut"
+    "subtitle": "Choose your watch and pay securely via PayPal.",
+    "buy": "Buy {model}"
   },
   "motion": {
     "eyebrow": "On the Wrist",

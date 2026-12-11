@@ -69,7 +69,7 @@ export async function HomeJsonLd({ locale }: { locale: string }) {
         {
           '@type': 'ContactPoint',
           contactType: 'sales',
-          telephone: `+${CONTACT.whatsapp}`,
+          telephone: `+${CONTACT.phone}`,
           areaServed: 'Worldwide',
           availableLanguage: ['English', 'Arabic'],
         },
