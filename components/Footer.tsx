@@ -14,6 +14,18 @@ export function Footer() {
           {t('footer.disclaimer')}
         </p>
       </div>
+      <div className="container-x mt-4 text-center text-xs text-white/40">
+        Made by{' '}
+        <a
+          href="https://cyberdyne-systems-corporation.com"
+          target="_blank"
+          rel="noopener"
+          aria-label="Cyberdyne Systems Corporation"
+          className="no-underline"
+        >
+          🦾
+        </a>
+      </div>
     </footer>
   );
 }
