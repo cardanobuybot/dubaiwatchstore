@@ -56,7 +56,7 @@ export async function WatchCTA({
           href={watch.paypal}
           target="_blank"
           rel="noopener noreferrer"
-          className="btn-gold shrink-0 whitespace-nowrap self-start md:self-center"
+          className="btn-paypal shrink-0 whitespace-nowrap self-start md:self-center"
         >
           {tc('buy')}
         </a>

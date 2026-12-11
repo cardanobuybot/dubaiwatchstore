@@ -53,7 +53,7 @@ export function WatchCard({ watch }: { watch: Watch }) {
             href={watch.paypal}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-gold mt-5 w-full"
+            className="btn-paypal mt-5 w-full"
           >
             {t('collection.buy')}
           </a>

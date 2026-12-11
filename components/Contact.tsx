@@ -24,7 +24,7 @@ export function Contact() {
                 href={w.paypal}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-gold w-full sm:w-auto"
+                className="btn-paypal w-full sm:w-auto"
               >
                 {t('buy', { model: tw(`${w.id}.model`) })}
               </a>

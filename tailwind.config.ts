@@ -18,6 +18,11 @@ const config: Config = {
           soft: '#141414',
           muted: '#1F1F1F',
         },
+        // PayPal's recommended button blue (developer.paypal.com button design guide)
+        paypal: {
+          DEFAULT: '#0070BA',
+          dark: '#005EA6',
+        },
       },
       fontFamily: {
         serif: ['var(--font-serif)', 'Georgia', 'serif'],
