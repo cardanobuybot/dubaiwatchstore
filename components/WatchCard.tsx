@@ -1,4 +1,5 @@
 import { useTranslations } from 'next-intl';
+import { Link } from '@/i18n/routing';
 import type { Watch } from '@/data/watches';
 
 export function WatchCard({ watch }: { watch: Watch }) {
@@ -11,7 +12,7 @@ export function WatchCard({ watch }: { watch: Watch }) {
   const badge = t('collection.limitedBadge');
 
   return (
-    <article className="group flex flex-col border border-white/5 bg-ink-soft transition hover:border-gold/40">
+    <article id={watch.id} className="group flex flex-col border border-white/5 bg-ink-soft transition hover:border-gold/40">
       <div className="relative aspect-[4/5] overflow-hidden bg-ink-muted">
         <img
           src={watch.image}
@@ -26,7 +27,9 @@ export function WatchCard({ watch }: { watch: Watch }) {
 
       <div className="flex flex-1 flex-col p-6">
         <p className="text-xs uppercase tracking-[0.25em] text-gold">{brand}</p>
-        <h3 className="font-display mt-2 text-2xl text-white">{model}</h3>
+        <h3 className="font-display mt-2 text-2xl text-white">
+          <Link href={`/watches/${watch.slug}`} className="hover:text-gold">{model}</Link>
+        </h3>
         <p className="mt-2 text-sm italic text-white/60">{tagline}</p>
 
         <p className="mt-6 flex-1 text-sm leading-relaxed text-white/60">

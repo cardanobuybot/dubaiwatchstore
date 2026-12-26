@@ -28,10 +28,10 @@
     "next": "أقدم"
   },
   "hero": {
-    "eyebrow": "The Palm Collection · Three Pieces. Never Repeated.",
-    "title": "Dubai, on your wrist.",
-    "subtitle": "Three automatic watches built around one idea: the Palm, drawn into the dial. One of each finish. When they're gone, they're gone.",
-    "cta": "View the Three"
+    "eyebrow": "مجموعة The Palm · ثلاث قطع فريدة",
+    "title": "دبي على معصمك",
+    "subtitle": "ثلاث ساعات أوتوماتيكية تتوسط موانئها رسمة النخلة. قطعة واحدة فقط من كل تشطيب.",
+    "cta": "اكتشف الساعات الثلاث"
   },
   "heroPlayer": {
     "playLabel": "تشغيل · ضوء قمر دبي",
@@ -39,12 +39,12 @@
     "onYouTube": "على يوتيوب"
   },
   "collection": {
-    "title": "The Collection",
-    "subtitle": "Three watches. Three owners. That's it.",
+    "title": "المجموعة",
+    "subtitle": "ثلاث ساعات، قطعة واحدة من كل طراز.",
     "price": "1,390 دولار",
     "priceAed": "≈ 5,105 درهم",
     "shipping": "شحن مجاني حول العالم",
-    "limitedBadge": "1 of 1",
+    "limitedBadge": "قطعة فريدة",
     "buy": "اشترِ عبر PayPal",
     "specsLabel": "المواصفات"
   },
@@ -88,23 +88,23 @@
     "w1": {
       "brand": "The Palm",
       "model": "Black",
-      "tagline": "Midnight over the Palm.",
-      "description": "Black DLC case and integrated bracelet, with the Palm silhouette at the heart of the dial. Exhibition case back.",
-      "specs": "Automatic NH72A · hand-winding · hacking seconds · 24 jewels · ~41h power reserve"
+      "tagline": "منتصف الليل فوق النخلة",
+      "description": "ساعة The Palm Black بعلبة وسوار مدمج بطلاء DLC أسود. يتوسط الميناء رسم النخلة ويكشف الغطاء الخلفي الشفاف عن الحركة الأوتوماتيكية NH72A.",
+      "specs": "حركة أوتوماتيكية NH72A · تعبئة يدوية · إيقاف عقرب الثواني · 24 حجرًا · احتياطي طاقة نحو 41 ساعة"
     },
     "w2": {
       "brand": "The Palm",
       "model": "Steel",
-      "tagline": "Daylight on the water.",
-      "description": "Brushed and polished stainless steel case and integrated bracelet, with the Palm silhouette at the heart of the dial. Exhibition case back.",
-      "specs": "Automatic NH70A · hand-winding · hacking seconds · 24 jewels · ~41h power reserve"
+      "tagline": "ضوء النهار على الماء",
+      "description": "ساعة The Palm Steel بعلبة وسوار مدمج من الفولاذ المقاوم للصدأ بلمسات مصقولة ومطفية. ميناء برسم النخلة وغطاء خلفي يكشف عن الحركة NH70A.",
+      "specs": "حركة أوتوماتيكية NH70A · تعبئة يدوية · إيقاف عقرب الثواني · 24 حجرًا · احتياطي طاقة نحو 41 ساعة"
     },
     "w3": {
       "brand": "The Palm",
       "model": "Gold",
-      "tagline": "Sunset over the fronds.",
-      "description": "Gold PVD case and integrated bracelet, with the Palm silhouette at the heart of the dial. Exhibition case back.",
-      "specs": "Automatic NH71A · hand-winding · hacking seconds · 24 jewels · ~41h power reserve"
+      "tagline": "غروب الشمس فوق سعف النخيل",
+      "description": "ساعة The Palm Gold بعلبة وسوار مدمج بطلاء PVD ذهبي. يتوسط الميناء رسم النخلة ويكشف الغطاء الخلفي الشفاف عن الحركة الأوتوماتيكية NH71A.",
+      "specs": "حركة أوتوماتيكية NH71A · تعبئة يدوية · إيقاف عقرب الثواني · 24 حجرًا · احتياطي طاقة نحو 41 ساعة"
     }
   }
 }

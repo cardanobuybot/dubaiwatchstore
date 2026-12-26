@@ -1,19 +1,14 @@
 import { getTranslations } from 'next-intl/server';
+import { watches } from '@/data/watches';
 import { Link } from '@/i18n/routing';
-
-const ITEMS: Array<{ id: 'w1' | 'w2' | 'w3'; img: string }> = [
-  { id: 'w1', img: '/watch-black.png' },
-  { id: 'w2', img: '/watch-silver.png' },
-  { id: 'w3', img: '/watch-rose.png' },
-];
 
 export async function WatchCTAAll({ locale }: { locale: string }) {
   const tc = await getTranslations({ locale, namespace: 'collection' });
   const cards = await Promise.all(
-    ITEMS.map(async (it) => {
+    watches.map(async (it) => {
       const t = await getTranslations({ locale, namespace: `watches.${it.id}` });
       return {
-        ...it,
+        id: it.id, slug: it.slug, image: it.image,
         brand: t('brand'),
         model: t('model'),
         tagline: t('tagline'),
@@ -30,12 +25,12 @@ export async function WatchCTAAll({ locale }: { locale: string }) {
         {cards.map((c) => (
           <Link
             key={c.id}
-            href="/#collection"
+            href={`/watches/${c.slug}`}
             className="group flex flex-col border border-white/5 bg-ink-soft p-4 transition hover:border-gold/40"
           >
             <div className="aspect-[4/5] overflow-hidden bg-ink-muted">
               <img
-                src={c.img}
+                src={c.image}
                 alt={`${c.brand} · ${c.model}`}
                 className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
                 loading="lazy"

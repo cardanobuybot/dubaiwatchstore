@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
 import { setRequestLocale, getTranslations } from 'next-intl/server';
 import { Link, type Locale } from '@/i18n/routing';
 import { Navbar } from '@/components/Navbar';
@@ -8,24 +9,37 @@ import { listPosts } from '@/lib/blog';
 const SITE_URL = 'https://dubaiwatchstore.ae';
 const PAGE_SIZE = 12;
 
-export async function generateMetadata({
-  params,
-}: {
+type PageProps = {
   params: Promise<{ locale: string }>;
-}): Promise<Metadata> {
+  searchParams: Promise<{ page?: string | string[] }>;
+};
+
+function pageNumber(value: string | string[] | undefined) {
+  if (value === undefined) return 1;
+  if (typeof value !== 'string' || !/^[1-9][0-9]*$/.test(value)) notFound();
+  return Number(value);
+}
+
+export async function generateMetadata({ params, searchParams }: PageProps): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'blog' });
+  const page = pageNumber((await searchParams).page);
+  const suffix = page > 1 ? `?page=${page}` : '';
+  const canonical = `/${locale}/blog${suffix}`;
+  const title = page > 1
+    ? `${t('title')} — ${locale === 'ar' ? 'صفحة' : 'Page'} ${page} — Dubai Watch Store`
+    : `${t('title')} — Dubai Watch Store`;
   return {
-    title: `${t('title')} — Dubai Watch Store`,
+    title,
     description: t('subtitle'),
     alternates: {
-      canonical: `/${locale}/blog`,
-      languages: { en: '/en/blog', ar: '/ar/blog', 'x-default': '/en/blog' },
+      canonical,
+      languages: page === 1 ? { en: '/en/blog', ar: '/ar/blog', 'x-default': '/en/blog' } : undefined,
     },
     openGraph: {
-      title: t('title'),
+      title,
       description: t('subtitle'),
-      url: `${SITE_URL}/${locale}/blog`,
+      url: SITE_URL + canonical,
       type: 'website',
     },
   };
@@ -34,10 +48,7 @@ export async function generateMetadata({
 export default async function BlogIndex({
   params,
   searchParams,
-}: {
-  params: Promise<{ locale: string }>;
-  searchParams: Promise<{ page?: string }>;
-}) {
+}: PageProps) {
   const { locale } = await params;
   const { page: pageParam } = await searchParams;
   setRequestLocale(locale);
@@ -45,8 +56,9 @@ export default async function BlogIndex({
   const loc = locale as Locale;
 
   const posts = listPosts(loc);
-  const page = Math.max(1, Number(pageParam) || 1);
+  const page = pageNumber(pageParam);
   const totalPages = Math.max(1, Math.ceil(posts.length / PAGE_SIZE));
+  if (page > totalPages) notFound();
   const current = posts.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
 
   return (

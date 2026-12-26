@@ -45,7 +45,9 @@ export async function WatchCTA({
           The Palm Collection · {tc('limitedBadge')}
         </p>
         <h3 className="font-display mt-2 text-xl text-white">
-          {brand} · {model}
+          {watch ? (
+            <a href={`/${locale}/watches/${watch.slug}`} className="hover:text-gold">{brand} · {model}</a>
+          ) : <>{brand} · {model}</>}
         </h3>
         <p className="mt-2 text-sm text-white/60">
           {tc('price')} <span className="text-white/40">· {tc('priceAed')}</span>

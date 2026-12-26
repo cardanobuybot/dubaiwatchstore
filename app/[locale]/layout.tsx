@@ -20,11 +20,17 @@ export async function generateMetadata({
   const { locale } = await params;
 
   const isAr = locale === 'ar';
+  const title = isAr
+    ? 'مجموعة The Palm | ثلاث ساعات أوتوماتيكية فريدة من دبي'
+    : 'The Palm Collection | Three One-of-One Automatic Watches from Dubai';
+  const description = isAr
+    ? 'اكتشف ساعات The Palm الأوتوماتيكية الثلاث من دبي. قطعة واحدة من كل طراز بميناء يحمل رسم النخلة. قارن بين الحركات والتشطيبات مع شحن مجاني حول العالم.'
+    : 'Compare The Palm Black, Steel and Gold automatic watches from Dubai. Each features a Palm dial, a different movement and free tracked worldwide shipping.';
 
   return {
-    title: 'The Palm Collection — Three One-of-One Automatic Watches, Dubai',
-    description:
-      'Three unique automatic watches with a hand-designed Palm dial. One of each, never repeated. Free worldwide tracked shipping.',
+    title,
+    description,
+    robots: { index: true, follow: true, 'max-image-preview': 'large' },
     metadataBase: new URL(SITE_URL),
     // Canonical и hreflang для каждой локали — Google больше не считает
     // en/ar «копиями без выбранного каноникала».
@@ -37,9 +43,8 @@ export async function generateMetadata({
       },
     },
     openGraph: {
-      title: 'The Palm Collection — Dubai, on your wrist.',
-      description:
-        'Three one-of-one automatic watches with a hand-designed Palm dial. Free worldwide tracked shipping.',
+      title,
+      description,
       url: `${SITE_URL}/${locale}`,
       siteName: 'The Palm Collection',
       type: 'website',
@@ -55,9 +60,8 @@ export async function generateMetadata({
     },
     twitter: {
       card: 'summary_large_image',
-      title: 'The Palm Collection',
-      description:
-        'Three one-of-one automatic watches with a hand-designed Palm dial.',
+      title,
+      description,
       images: ['/og.png?v=2'],
     },
     verification: {
